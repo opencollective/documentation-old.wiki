@@ -75,9 +75,9 @@ See our dedicated [FAQ for backers](FAQ-for-backers)
 
 ### What's the status of your company?
 
-We are a US based company registered in the Delaware. 
+We are a US based C corp registered in the Delaware. 
 
-We also have created a non profit [Open Collective Foundation 501c3](https://opencollective.com/foundation) to host charitable open collectives and the [Open Source Collective 501c6](https://opencollective.com/opensource) to host open source projects around the world.
+We also have created a non profit the [Open Collective Foundation 501c3](https://opencollective.com/foundation) to host charitable open collectives and the [Open Source Collective 501c6](https://opencollective.com/opensource) to host open source projects around the world.
 
 ### When did you start?
 
@@ -89,7 +89,7 @@ Then [Pia and Aseem joined as cofounders in January 2016](https://medium.com/ope
 
 Our team is distributed between New York City, Toronto, Guadalajara, Brussels and Berlin.
 
-### Who are your investors?
+### How much money have you raised and who are your investors?
 
 <details>
   <summary>We raised a total of $2,815,000 so far ($815k on convertible notes in 2015-2016, $2M Series Seed in June 2017)</summary>
