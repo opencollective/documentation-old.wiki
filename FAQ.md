@@ -1,4 +1,4 @@
-# For collectives
+## For collectives
 
 ### What is an Open Collective?
 An Open Collective is a group of people with a shared mission that operates in full transparency. Everyone can see how they receive or spend money.
@@ -66,12 +66,12 @@ Few blog post to highlight:
 - [A New Way to Fund Open Source Projects](https://medium.com/open-collective/a-new-way-to-fund-open-source-projects-91a51b1b7aac#.ky05pse2h) that talks about why simply putting a PayPal email doesn't work to raise funds for an open source community
 - [Ten Steps to Successful Open Source Crowdfunding](https://medium.com/open-collective/ten-steps-to-successful-open-source-crowdfunding-fa2b43e82687): money doesn't magically falls down from trees. This post provides a list of tips and tricks to be successful at fundraising for your open source project.
 
-# For Backers
+## For Backers
 
 See our dedicated [FAQ for backers](FAQ-for-backers)
 
 
-# About the company
+## About the company
 
 ### What's the status of your company?
 
