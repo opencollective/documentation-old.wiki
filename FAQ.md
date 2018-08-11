@@ -1,4 +1,4 @@
-## For collectives
+- [for collectives](FAQ-for-collectives)
 
 ### Where can I read more about Open Collective?
 
