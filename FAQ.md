@@ -1,4 +1,7 @@
+### Specific questions
+
 - [for collectives](FAQ-for-collectives)
+- [for submitting expenses and invoices to a collective](FAQ-for-expenses)
 - [for backers](FAQ-for-backers)
 - [for host](FAQ-for-hosts)
 
@@ -9,6 +12,8 @@ Few blog post to highlight:
 - [A New Form of Association for the Internet Generation](https://medium.com/open-collective/a-new-form-of-association-for-the-internet-generation-part-1-6d6c4f5dd27f#.bupyo3bl3) that talks about the original idea for Open Collective and the need to provide a new form of association that can be created as easily as a Facebook group and that gets out of the way, so that communities can focus on their purpose.
 - [A New Way to Fund Open Source Projects](https://medium.com/open-collective/a-new-way-to-fund-open-source-projects-91a51b1b7aac#.ky05pse2h) that talks about why simply putting a PayPal email doesn't work to raise funds for an open source community
 - [Ten Steps to Successful Open Source Crowdfunding](https://medium.com/open-collective/ten-steps-to-successful-open-source-crowdfunding-fa2b43e82687): money doesn't magically falls down from trees. This post provides a list of tips and tricks to be successful at fundraising for your open source project.
+
+See also our [About Page](https://opencollective.com/about).
 
 
 ## About the company
