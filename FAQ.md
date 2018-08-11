@@ -2,7 +2,7 @@
 
 - [for collectives](FAQ-for-collectives)
 - [for submitting expenses and invoices to a collective](FAQ-for-expenses)
-- [for backers](FAQ-for-backers)
+- [for backers](FAQ-for-backers) (individuals and organizations)
 - [for host](FAQ-for-hosts)
 
 ### Where can I read more about Open Collective?
