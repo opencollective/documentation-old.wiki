@@ -1,6 +1,3 @@
-
-## Essays
-
 [Subscribe to our blog on Medium](https://medium.com/open-collective)
 
 - [A New Form of Association For the Internet Generation](https://medium.com/open-collective/a-new-form-of-association-for-the-internet-generation-part-1-6d6c4f5dd27f#.i2x2jjp79), Xavier Damman
