@@ -1,4 +1,3 @@
-# Talks
 Subscribe to our [Talks Playlist on YouTube](https://www.youtube.com/playlist?list=PLXg2bdeeuFip6JoPoYgdm3AQ53lfEOjnw)
 
 - [Transparent by Design](https://www.youtube.com/watch?v=yrXO6c6Q7wU&list=PLXg2bdeeuFip6JoPoYgdm3AQ53lfEOjnw&index=4&t=0s), Pia Mancini, Monki Gras, London 2018
