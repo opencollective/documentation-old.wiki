@@ -1,4 +1,4 @@
-## <a name="expense">How do I submit an expense and get paid?
+### <a name="expense">How do I submit an expense and get paid?
 Go to the page of the Collective you're submitting the expense to, and click "Submit Expense". You will need to upload a valid receipt or invoice, and provide your PayPal address.
 
 Each collective and host can specify expense policies and helpful info, like the details for invoicing, at the top of the 'new expense' page ([example](https://opencollective.com/webpack/expenses/new)).
@@ -16,7 +16,7 @@ To approve expenses for your Collective, use the links on the notification email
 Expenses are paid weekly, on Fridays. Please contact [our support](mailto:support@opencollective.com) if you have any questions.
 
 
-## What's the decision process to approve and pay an expense?
+### What's the decision process to approve and pay an expense?
 
 Anyone can file an expense to any collective (in the same way that anyone can make a pull request to any open source project). But one of the administrators of the collective has to approve it.
 
@@ -29,17 +29,19 @@ Even though the expense might be approved by the collective, the host may still 
 Notes: 
 - Whenever you modify the amount or description of the expense, it will have to be approved again by one of the administrators of the collective. Once the expense has been paid, it cannot be modified.
 
-## Is the receipt or invoice public?
+### Is the receipt or invoice public?
 
 All expenses are public but their attachment is kept private as it may contain personal information. Only the administrators of the collective and of the host can see it.
 
-## What types of expenses are acceptable expenses?
+<!-- TODO
+### What types of expenses are acceptable expenses?
 
-## What types of expenses are not acceptable?
+### What types of expenses are not acceptable?
 
-## What's the difference between a receipt and an invoice?
+### What's the difference between a receipt and an invoice?
+-->
 
-## What makes an expense valid?
+### What makes an expense valid?
 
 To be valid, an invoice must include: 
  - What it is for (feature built, work done, etc)
@@ -51,7 +53,7 @@ To be valid, an invoice must include:
 
 Private information provided on invoices is not viewable publicly. The expense amount will be listed on the Collective's public page, but the invoice itself is only visible to the host and core contributors.
 
-## Tax forms
+### Tax forms
 
 If you are filling invoices for more than $600 (or equivalent) in the year, you will need to send one of those forms to the host of your collective:
 
