@@ -28,4 +28,4 @@ It helps our collectives manage their monthly budget. Instead of getting donatio
 We're working on a way to charge a single payment spread out across monthly contributions, to reduce payment processor transaction fees.
           
 ### How can I cancel my monthly donation?
-We are sorry to see you go! Go to your subscriptions page (https://opencollective.com/:profile/subscriptions) (replace `:profile` with the url of your profile).
+We are sorry to see you go! Go to your subscriptions page (https://opencollective.com/:profile/subscriptions) (replace `:profile` with the url of your profile) and click on the three dots on the top right corner of the card. 
